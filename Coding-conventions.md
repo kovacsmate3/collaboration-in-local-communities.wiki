@@ -1,5 +1,3 @@
-# Coding conventions
-
 This page summarizes the coding standards for the
 `collaboration-in-local-communities` monorepo.
 
